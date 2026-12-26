@@ -139,7 +139,7 @@ export const experience = [
     dates: "Nov 2025 to Sep 2026",
     points: [
       "Built reusable Next.js interfaces and the audit reporting workflow for a Cyber Incident Management System.",
-      "Streamed Kafka ticket events into Odoo, which ended the manual handoff from ticket to task.",
+      "Streamed Kafka ticket events into Odoo19, which ended the manual handoff from ticket to task.",
       "Deployed Paperless-ngx and Paperless-AI for OCR indexing, AI-assisted classification and email ingestion.",
     ],
   },
