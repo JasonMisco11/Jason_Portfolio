@@ -143,7 +143,7 @@ export const cardRequests = [
   },
   {
     label: "Organizations",
-    detail: "Cards for your team.",
+    detail: "Cards for your team or company.",
     href: mailto("Smart business cards for an organization", [
       "Hi Jason,",
       "",
