@@ -1,4 +1,4 @@
-import { cardRequests, projects, site, skills } from "./site";
+import { projects, site, skills } from "./site";
 
 export type AnswerLink = { label: string; href: string };
 
@@ -29,7 +29,7 @@ export const entries: Entry[] = [
     match: ["projects", "project", "built", "portfolio", "your work", "made", "side projects", "apps"],
     text: "The big one is ChaleChop, a food ordering platform with four kinds of user and real Paystack payments. I’ve also built BTF Educational Consult’s website and internal workspace, released their mobile app, and made a VS Code extension for Moodle quizzes, an NFC business card, a youth employment portal and an interior design company’s website.",
     links: [{ label: "See the projects", href: "#work" }],
-    followUps: ["Tell me about ChaleChop", "What is BTF Workspace?", "Can I get a smart business card?"],
+    followUps: ["Tell me about ChaleChop", "What is BTF Workspace?", "What is the NFC card?"],
   },
   {
     id: "chalechop",
@@ -54,9 +54,8 @@ export const entries: Entry[] = [
   },
   {
     id: "card",
-    match: ["nfc", "business card", "business cards", "smart card", "smart cards", "smart business card", "smart business cards", "request a card", "request a smart business card", "order a card"],
-    text: "I built an NFC business card. Tap it on a phone and your profile opens, with your contact details and links. You can request one for yourself or for your organization, and it starts with an email to me.",
-    links: cardRequests.map(({ label, href }) => ({ label: `For ${label.toLowerCase()}`, href })),
+    match: ["nfc", "nfc card", "business card", "business cards", "smart card", "smart cards", "smart business card", "smart business cards"],
+    text: "I built an NFC business card. Tap it on a phone and your profile opens, with your contact details and links.",
     followUps: ["What else have you built?", "How can I contact you?"],
   },
   {

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
-import { cardRequests, projects, site, type Project } from "@/content/site";
+import { projects, type Project } from "@/content/site";
 import { DemoVideo } from "./demo-video";
 import { GiftDemo } from "./gift-demo";
 import { NfcDemo } from "./nfc-demo";
@@ -51,40 +51,15 @@ export function Projects() {
               className="w-full rounded-2xl border border-line"
             />
           </Card>
-          <Card project={projects.gift} className="md:col-span-6">
+          <Card project={projects.gift} className="md:col-span-4">
             <GiftDemo />
           </Card>
-          <Card project={projects.nfc} className="md:col-span-6">
-            <div className="grid items-center gap-12 md:grid-cols-2">
-              <NfcDemo />
-              <CardRequest />
-            </div>
+          <Card project={projects.nfc} className="md:col-span-2">
+            <NfcDemo />
           </Card>
         </div>
       </div>
     </section>
-  );
-}
-
-function CardRequest() {
-  return (
-    <div id="smart-card">
-      <h4 className="text-2xl leading-tight font-semibold tracking-[-0.03em]">Request a smart business card</h4>
-      <p className="mt-2 text-muted">Who is it for? Your choice opens an email to me with the details to fill in.</p>
-      <ul className="mt-5 grid gap-3">
-        {cardRequests.map((request) => (
-          <li key={request.label}>
-            <a href={request.href} className="block rounded-2xl bg-tile px-5 py-4 transition-opacity hover:opacity-75">
-              <span className="block text-lg font-semibold tracking-tight">{request.label}</span>
-              <span className="text-muted">{request.detail}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p className="mt-4 text-[0.9375rem] text-muted">
-        No email app? Write to <span className="font-medium break-words text-ink select-all">{site.email}</span>.
-      </p>
-    </div>
   );
 }
 

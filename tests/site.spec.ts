@@ -51,13 +51,3 @@ test("the CV link opens the PDF", async ({ page, request }) => {
   const response = await request.get((await link.getAttribute("href"))!);
   expect(response.headers()["content-type"]).toBe("application/pdf");
 });
-
-for (const [name, field] of [["Entrepreneurs", "My business:"], ["Organizations", "How many people need a card:"]]) {
-  test(`the ${name} card request opens a filled-in email`, async ({ page }) => {
-    const href = await page.locator("#smart-card").getByRole("link", { name }).getAttribute("href");
-    const email = new URL(href!);
-    expect(email.pathname).toBe("jasonmisco11@gmail.com");
-    expect(email.searchParams.get("subject")).toContain("Smart business card");
-    expect(email.searchParams.get("body")).toContain(field);
-  });
-}

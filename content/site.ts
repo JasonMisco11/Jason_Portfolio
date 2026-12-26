@@ -120,45 +120,6 @@ export const projects: Record<ProjectId, Project> = {
   },
 };
 
-const mailto = (subject: string, lines: string[]) =>
-  `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\r\n"))}`;
-
-/** Each link opens an email the visitor finishes and sends. */
-export const cardRequests = [
-  {
-    label: "Entrepreneurs",
-    detail: "A card for you and your business.",
-    href: mailto("Smart business card for an entrepreneur", [
-      "Hi Jason,",
-      "",
-      "I’d like a smart business card.",
-      "",
-      "My name:",
-      "My business:",
-      "What the card should open (contact details, website, social links):",
-      "How many cards:",
-      "",
-      "Thanks",
-    ]),
-  },
-  {
-    label: "Organizations",
-    detail: "Cards for your team or company.",
-    href: mailto("Smart business cards for an organization", [
-      "Hi Jason,",
-      "",
-      "We’d like smart business cards for our team.",
-      "",
-      "My name:",
-      "Organization:",
-      "How many people need a card:",
-      "What the cards should open (contact details, website, social links):",
-      "",
-      "Thanks",
-    ]),
-  },
-];
-
 export const experience = [
   {
     company: "BTF Educational Consult",

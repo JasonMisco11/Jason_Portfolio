@@ -9,7 +9,7 @@ export function GiftDemo() {
   const [wrong, setWrong] = useState("Kumasi, Tamale");
 
   return (
-    <div className="grid gap-3 md:grid-cols-2 md:gap-8">
+    <div className="grid gap-3 lg:grid-cols-2 lg:gap-8">
       <div className="grid content-start gap-3">
         <label className="grid gap-1 text-[0.9375rem]">
           Question
@@ -29,7 +29,7 @@ export function GiftDemo() {
       <pre
         aria-label="GIFT output"
         tabIndex={0}
-        className="mt-1 min-h-44 md:mt-0 overflow-x-auto rounded-2xl bg-[#1d1d1f] p-5 font-mono text-[0.875rem] leading-relaxed text-[#f5f5f7]"
+        className="mt-1 min-h-44 lg:mt-0 overflow-x-auto rounded-2xl bg-[#1d1d1f] p-5 font-mono text-[0.875rem] leading-relaxed text-[#f5f5f7]"
       >
         {toGift(question, correct, wrong.split(","))}
       </pre>

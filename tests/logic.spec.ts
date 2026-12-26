@@ -18,7 +18,7 @@ const expected: Record<string, string> = {
   "Tell me about ChaleChop": "chalechop",
   "How do you handle failed payments?": "payments",
   "What is BTF Workspace?": "btf",
-  "Can I get a smart business card?": "card",
+  "What is the NFC card?": "card",
   "Do you make NFC cards?": "card",
   "Hi, can I see your resume?": "resume",
   "Are you AI?": "site",
