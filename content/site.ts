@@ -53,7 +53,7 @@ export const projects: Record<ProjectId, Project> = {
     id: "btf-website",
     name: "BTF Educational Consult",
     summary:
-      "I built the company’s public website in Next.js. It scores 100 for performance in Lighthouse.",
+      "Built the company’s public website in Next.js. It scores 100 for performance in Lighthouse.",
     stack: [],
     link: { href: "https://www.btfeducationalconsult.com", label: "Visit the BTF website" },
   },
@@ -80,7 +80,7 @@ export const projects: Record<ProjectId, Project> = {
     id: "btf-workspace",
     name: "BTF Workspace",
     summary:
-      "The team’s internal platform, which I designed and built as the only engineer. It puts projects, tasks, teams, student cases and research in one system. Spreadsheet import moves existing records in without retyping.",
+      "The team’s internal platform, which I designed and built. It puts projects, tasks, teams, student cases and research in one system. Spreadsheet import moves existing records in without retyping.",
     stack: ["NestJS", "Prisma", "PostgreSQL", "React"],
     video: {
       source: { file: asset("/videos/btf-workspace.mp4") },
