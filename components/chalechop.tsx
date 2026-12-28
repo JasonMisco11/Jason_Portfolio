@@ -1,8 +1,7 @@
-import Image from "next/image";
 import { projects } from "@/content/site";
 import { DemoVideo } from "./demo-video";
+import { IPhone } from "./iphone";
 import { PaymentDemo } from "./payment-demo";
-import { asset } from "@/lib/asset";
 
 const roles = [
   { name: "Customers", does: "order and pay" },
@@ -42,28 +41,17 @@ export function ChaleChop() {
         </div>
 
         <div className="relative mx-auto w-full max-w-[27rem] pb-14 md:pb-20">
-          <div className="device phone-rise ml-auto w-[58%]">
-            <div>
-              <Image
-                src={asset("/images/chalechop-order.webp")}
-                alt="ChaleChop’s order page, with a tool that finds food for a budget of 30, 50 or 100 cedis"
-                width={780}
-                height={1688}
-                className="w-full"
-              />
-            </div>
-          </div>
-          <div className="device phone-rise absolute bottom-0 left-0 w-[58%]">
-            <div>
-              <Image
-                src={asset("/images/chalechop.webp")}
-                alt="ChaleChop’s home page, headed Chale, chop, with meals and groceries brought to students on campus"
-                width={780}
-                height={1688}
-                className="w-full"
-              />
-            </div>
-          </div>
+          <IPhone
+            src="/images/chalechop-order.webp"
+            alt="ChaleChop’s order page, with a tool that finds food for a budget of 30, 50 or 100 cedis"
+            tabBar
+            className="phone-rise ml-auto w-[58%]"
+          />
+          <IPhone
+            src="/images/chalechop.webp"
+            alt="ChaleChop’s home page, headed Chale, chop, with meals and groceries brought to students on campus"
+            className="phone-rise absolute bottom-0 left-0 w-[58%]"
+          />
         </div>
       </div>
 

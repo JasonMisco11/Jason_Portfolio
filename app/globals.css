@@ -166,6 +166,83 @@ body {
     overflow: hidden;
   }
 
+  /* An iPhone drawn in proportion: every size follows the phone's own width. */
+  .iphone {
+    container-type: inline-size;
+  }
+  .iphone-body {
+    position: relative;
+    margin-inline: 0.7cqw;
+    padding: 3.3cqw;
+    border-radius: 17cqw;
+    background: #050506;
+    box-shadow:
+      inset 0 0 0 0.9cqw #7d7d84,
+      inset 0 0 0 1.3cqw #2c2c30,
+      0 40px 80px -24px rgb(20 10 0 / 0.38);
+  }
+  .iphone-button {
+    position: absolute;
+    width: 1cqw;
+    margin-inline: -0.7cqw;
+    border-radius: 0.4cqw;
+    background: #66666d;
+  }
+  .iphone-screen {
+    position: relative;
+    aspect-ratio: 780 / 1688;
+    overflow: hidden;
+    border-radius: 13.7cqw;
+    background: #fff;
+  }
+  .iphone-status {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 12.8cqw;
+    padding: 1.6cqw 7cqw 0 11cqw;
+    color: #000;
+    font-size: 4cqw;
+    font-weight: 600;
+    line-height: 1;
+  }
+  .iphone-status svg {
+    width: 17.5cqw;
+  }
+  .iphone-island {
+    position: absolute;
+    top: 2.6cqw;
+    left: 50%;
+    width: 29cqw;
+    height: 8.6cqw;
+    translate: -50% 0;
+    border-radius: 999px;
+    background: #000;
+  }
+  .iphone-tabs {
+    position: absolute;
+    inset: auto 0 0;
+    padding-bottom: 6.2cqw;
+    background: #fff;
+  }
+  .iphone-tabs img {
+    width: 100%;
+    aspect-ratio: 780 / 124;
+    object-fit: cover;
+    object-position: bottom;
+  }
+  .iphone-home {
+    position: absolute;
+    bottom: 1.9cqw;
+    left: 50%;
+    width: 33cqw;
+    height: 1.2cqw;
+    translate: -50% 0;
+    border-radius: 999px;
+    background: #000;
+  }
+
   .field {
     width: 100%;
     border-radius: 0.75rem;
